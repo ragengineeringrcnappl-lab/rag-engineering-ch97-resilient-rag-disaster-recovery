@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-26T04:21:50.922648+00:00",
+  "fault_injection_enabled": true,
+  "A_normal": {
+    "requests": 260,
+    "availability_any_mode": 1.0,
+    "grounded_answer_success": 1.0,
+    "modes": {
+      "generated": 260
+    },
+    "latency_ms": {
+      "p50": 4.5,
+      "p95": 7.9,
+      "p99": 9.3,
+      "mean": 4.9
+    }
+  },
+  "B_model_outage": {
+    "requests": 65,
+    "answered_any_mode": 65,
+    "modes": {
+      "retrieval_only": 65
+    },
+    "latency_ms": {
+      "p50": 3.8,
+      "p95": 8.6,
+      "p99": 39.2
+    },
+    "model_breaker_state": "open",
+    "model_logical_calls": 65,
+    "model_attempts": 3,
+    "retry_amplification": 0.05,
+    "retry_bound": 2
+  },
+  "C_vector_outage": {
+    "requests": 4,
+    "modes": {
+      "cached_procedure": 4
+    },
+    "generated_during_outage": 0,
+    "unauthorised_citations": 0,
+    "partner_probe_mode": "abstained",
+    "latency_ms": {
+      "p50": 5.3,
+      "p95": 137.4
+    }
+  },
+  "D_disaster_recovery": {
+    "backup_id": "bk-20261226T042157-d36c45",
+    "backup_sha256": "fb0b71e080aba7853f55a7a051d9eed0f0448e5ef8ff2ec00289a1c82c13ffc1",
+    "backup_chunks": 38,
+    "measured_rpo_seconds": 3.0,
+    "declared_rpo_seconds": 900,
+    "restore_status": 200,
+    "restore_reconciled": true,
+    "measured_rto_seconds": 0.084,
+    "declared_rto_seconds": 30,
+    "requeued_jobs": 0,
+    "created_at": "2026-12-26T04:21:57.740871+00:00"
+  }
+}

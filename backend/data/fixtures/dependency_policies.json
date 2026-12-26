@@ -1,0 +1,19 @@
+{
+  "dataset": "Bootstrap resilience contracts. Seeded into control.dependency_policies when the table is empty.",
+  "policies": [
+    {"dependency": "vector_store", "timeout_seconds": 1.0, "retry_limit": 2, "backoff_base_seconds": 0.05, "backoff_max_seconds": 0.4, "circuit_threshold": 3, "circuit_recovery_seconds": 2.0, "concurrency_limit": 8, "fallback_mode": "cached_procedure"},
+    {"dependency": "model", "timeout_seconds": 2.0, "retry_limit": 1, "backoff_base_seconds": 0.05, "backoff_max_seconds": 0.3, "circuit_threshold": 3, "circuit_recovery_seconds": 2.0, "concurrency_limit": 4, "fallback_mode": "retrieval_only"},
+    {"dependency": "source_connector", "timeout_seconds": 3.0, "retry_limit": 3, "backoff_base_seconds": 0.05, "backoff_max_seconds": 0.4, "circuit_threshold": 4, "circuit_recovery_seconds": 3.0, "concurrency_limit": 2, "fallback_mode": "none"},
+    {"dependency": "queue", "timeout_seconds": 1.0, "retry_limit": 1, "backoff_base_seconds": 0.05, "backoff_max_seconds": 0.2, "circuit_threshold": 5, "circuit_recovery_seconds": 2.0, "concurrency_limit": 4, "fallback_mode": "defer"},
+    {"dependency": "index", "timeout_seconds": 5.0, "retry_limit": 0, "backoff_base_seconds": 0.0, "backoff_max_seconds": 0.0, "circuit_threshold": 1, "circuit_recovery_seconds": 5.0, "concurrency_limit": 1, "fallback_mode": "reject_candidate"}
+  ],
+  "objectives": {
+    "availability_slo": {"target": 0.99, "definition": "Share of queries answered in any mode (generated, cached, retrieval-only or an explicit abstention) without a 5xx."},
+    "grounded_answer_slo": {"target": 0.9, "definition": "Share of generated or cached answers whose citations are valid and authorised and whose groundedness passes."},
+    "p95_latency_ms_slo": {"target": 1500, "definition": "95th percentile end-to-end latency of /v1/query on the lab machine."},
+    "freshness_max_seconds": {"target": 604800, "definition": "Maximum age of the active snapshot before answers are flagged stale (7 days)."},
+    "unauthorised_evidence_slo": {"target": 0, "definition": "Count of cited or returned evidence that the principal is not authorised to read. Must be zero."},
+    "rto_seconds": {"target": 30, "definition": "Declared recovery time objective for rollback and restore in this lab."},
+    "rpo_seconds": {"target": 900, "definition": "Declared recovery point objective: maximum acceptable age of the newest usable backup."}
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "dataset": "SYNTHETIC evaluation queries. roles = principal roles used for retrieval tests and live tests.",
+  "queries": [
+    {"id": "EQ-01", "question": "How do I inspect the nose wheel steering actuator for leakage?", "expected_doc_id": "MX-PROC-SYN-001", "roles": ["maintenance_engineer"]},
+    {"id": "EQ-02", "question": "What is the fault isolation step for an APU bleed air valve fault?", "expected_doc_id": "MX-PROC-SYN-002", "roles": ["maintenance_engineer"]},
+    {"id": "EQ-03", "question": "How long can a Category B deferred defect stay open?", "expected_doc_id": "MX-PROC-SYN-003", "roles": ["maintenance_engineer"]},
+    {"id": "EQ-04", "question": "When should engine oil quantity be checked after servicing?", "expected_doc_id": "MX-PROC-SYN-004", "roles": ["maintenance_engineer"]},
+    {"id": "EQ-05", "question": "When do we start a ground delay programme?", "expected_doc_id": "OPS-PLAY-SYN-001", "roles": ["controller"]},
+    {"id": "EQ-06", "question": "How is a spare aircraft used during a technical AOG swap?", "expected_doc_id": "OPS-PLAY-SYN-002", "roles": ["duty_manager"]},
+    {"id": "EQ-07", "question": "In what order are passengers rebooked when a flight is cancelled?", "expected_doc_id": "OPS-PLAY-SYN-003", "roles": ["duty_manager"]},
+    {"id": "EQ-08", "question": "How long is holdover time after de-icing fluid application?", "expected_doc_id": "APT-OPS-SYN-001", "roles": ["controller"]},
+    {"id": "EQ-09", "question": "How do we resolve a gate conflict at Terminal B?", "expected_doc_id": "APT-OPS-SYN-002", "roles": ["controller"]},
+    {"id": "EQ-10", "question": "What are the ramp safety rules in low visibility?", "expected_doc_id": "APT-OPS-SYN-003", "roles": ["controller"]},
+    {"id": "EQ-11", "question": "How do we restore the operations knowledge index from a verified backup?", "expected_doc_id": "DR-RUNBOOK-SYN-001", "roles": ["sre"]},
+    {"id": "EQ-12", "question": "What approval rules apply to chaos experiments and fault injection?", "expected_doc_id": "DR-RUNBOOK-SYN-002", "roles": ["sre"]},
+    {"id": "EQ-13", "question": "How is crew duty time reset after a long delay?", "expected_doc_id": "OPS-PLAY-SYN-004", "roles": ["duty_manager"]}
+  ]
+}

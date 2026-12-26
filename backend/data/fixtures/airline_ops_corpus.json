@@ -1,0 +1,111 @@
+{
+  "dataset": "SYNTHETIC airline operations corpus. Not an approved airline or regulator document.",
+  "corpus_version": "corpus-2026.06-synthetic",
+  "acl_version": "acl-2026-06-v1",
+  "documents": [
+    {
+      "doc_id": "MX-PROC-SYN-001",
+      "title": "Nose wheel steering actuator inspection (synthetic)",
+      "source_system": "MX-DOCS-SYN",
+      "acl": ["maintenance_engineer", "duty_manager", "incident_commander", "knowledge_steward"],
+      "effective_date": "2026-05-01",
+      "text": "Purpose: confirm the nose wheel steering actuator is free of external leakage before the next departure. Scope: all synthetic narrow-body fleet types in this training set. Procedure: park the aircraft on a level surface and set the parking brake. Inspect the actuator body and hydraulic fittings for seepage or staining. Record any wetness on the work card and classify it as minor if the stain is smaller than a coin. A visible drip requires a leak check under pressure and a deferral decision by the duty manager. Limits: no more than one damp area per fitting is permitted. Any cracked fitting is a stop item and the aircraft stays on ground until the part is replaced and the system is pressure tested. Sign the inspection only after the work card and the defect log agree."
+    },
+    {
+      "doc_id": "MX-PROC-SYN-002",
+      "title": "APU bleed air valve fault isolation (synthetic)",
+      "source_system": "MX-DOCS-SYN",
+      "acl": ["maintenance_engineer", "duty_manager", "incident_commander", "knowledge_steward"],
+      "effective_date": "2026-05-01",
+      "text": "Symptom: the APU bleed air valve reports a fault during engine start or the cabin air pack cannot be supplied from the APU. Step one: check the bleed valve position indication on the flight deck panel and compare it with the maintenance page. Step two: inspect the valve electrical connector for corrosion and confirm the pin seating is correct. Step three: run the valve functional test from the maintenance menu. A failed functional test requires replacement of the valve actuator, not the whole valve, when the actuator part number is listed in the parts catalogue. Record the fault code, the test result and the part serial numbers. The aircraft may be dispatched with the APU bleed inoperative only when the minimum equipment list item for that configuration is applied."
+    },
+    {
+      "doc_id": "MX-PROC-SYN-003",
+      "title": "Deferred defect handling and MEL reference (synthetic)",
+      "source_system": "MX-DOCS-SYN",
+      "acl": ["maintenance_engineer", "duty_manager", "incident_commander", "knowledge_steward"],
+      "effective_date": "2026-04-15",
+      "text": "A deferred defect is a fault that does not prevent a safe flight and is carried under the minimum equipment list. The engineer writes the defect, the rectification interval and the operational procedure on the technical log. The duty manager confirms the deferral and records the time limit. Category A items must be rectified within the interval printed in the list. Category B items allow three calendar days unless the list states another value. Deferrals may not be extended by simply re-writing the entry. An extension requires an approved engineering order and a second signature from the certifying engineer on duty."
+    },
+    {
+      "doc_id": "MX-PROC-SYN-004",
+      "title": "Engine oil quantity check after servicing (synthetic)",
+      "source_system": "MX-DOCS-SYN",
+      "acl": ["maintenance_engineer", "duty_manager", "incident_commander", "knowledge_steward"],
+      "effective_date": "2026-05-20",
+      "text": "Check the engine oil quantity fifteen minutes after engine shutdown, with the aircraft on level ground. Read the sight glass or the indication page according to the type. Add oil only from a sealed container of the approved specification. Do not overfill. Record the quantity added in the technical log together with the batch number. A quantity below the minimum marking requires servicing before the next flight. Repeated consumption above the trend limit is reported to the reliability team the same shift."
+    },
+    {
+      "doc_id": "OPS-PLAY-SYN-001",
+      "title": "Ground delay programme playbook (synthetic)",
+      "source_system": "OPS-PLAYBOOK-SYN",
+      "acl": ["controller", "duty_manager", "incident_commander", "knowledge_steward"],
+      "effective_date": "2026-03-10",
+      "text": "A ground delay programme is started when arrival demand exceeds the declared airport capacity for more than thirty minutes. The duty manager requests the programme from the flow team and publishes the expected delay per departure bank. Controllers hold aircraft at the gate when the departure slot is later than the published delay. Update the delay message every thirty minutes. End the programme when the arrival queue has cleared and the capacity figure has been restored for two consecutive reports."
+    },
+    {
+      "doc_id": "OPS-PLAY-SYN-002",
+      "title": "Aircraft swap during technical AOG (synthetic)",
+      "source_system": "OPS-PLAYBOOK-SYN",
+      "acl": ["duty_manager", "maintenance_engineer", "incident_commander"],
+      "effective_date": "2026-04-02",
+      "text": "An aircraft on ground is a technical AOG when it cannot be dispatched and the rectification time exceeds the scheduled departure. The duty manager evaluates a swap with a spare aircraft that has the same configuration and seat map. The maintenance engineer confirms the swap aircraft is serviceable and the crew qualification matches. Passengers and bags are transferred with a documented manifest. The original aircraft is recovered when the defect is closed and the release to service is signed."
+    },
+    {
+      "doc_id": "OPS-PLAY-SYN-003",
+      "title": "Passenger rebooking priority rules during cancellations (synthetic)",
+      "source_system": "OPS-PLAYBOOK-SYN",
+      "acl": ["duty_manager", "controller", "incident_commander"],
+      "effective_date": "2026-02-20",
+      "text": "When a flight is cancelled, rebook passengers in this order: passengers with a connection that is still operating, passengers with medical or assistance needs, unaccompanied minors, and then all other passengers by booking time. Never separate a travelling party. Offer the earliest alternative within two hours of the original departure before offering a next-day option. Record every rebooking reason code so the disruption report can be reconciled with the revenue system."
+    },
+    {
+      "doc_id": "OPS-PLAY-SYN-004",
+      "title": "Crew duty time reset after long delay (synthetic, restricted)",
+      "source_system": "OPS-PLAYBOOK-SYN",
+      "acl": ["duty_manager", "incident_commander"],
+      "effective_date": "2026-01-30",
+      "text": "Restricted to duty managers and the incident commander. When a delay extends crew duty beyond the planned limit, the duty manager contacts crew planning before any further departure. A reset is granted only when the crew member has the required rest period at the place of duty. Record the new duty start time, the reason and the approving manager. Crew who exceed the limit are not rostered until the review is complete."
+    },
+    {
+      "doc_id": "APT-OPS-SYN-001",
+      "title": "De-icing hold and holdover time guidance (synthetic)",
+      "source_system": "APT-OPS-SYN",
+      "acl": ["controller", "duty_manager", "maintenance_engineer", "incident_commander"],
+      "effective_date": "2026-01-12",
+      "text": "Holdover time is the protection period after a de-icing fluid is applied. It starts when the fluid application begins. Look up the fluid type and the outside air temperature and precipitation in the holdover table. Crews must check the aircraft before take-off when the holdover time is about to expire. If the holdover time is exceeded, the aircraft must be de-iced again. Ground crews record the start time, the fluid type and the mixture on the de-icing log."
+    },
+    {
+      "doc_id": "APT-OPS-SYN-002",
+      "title": "Gate conflict resolution at Terminal B (synthetic)",
+      "source_system": "APT-OPS-SYN",
+      "acl": ["controller", "duty_manager"],
+      "effective_date": "2026-03-01",
+      "text": "A gate conflict exists when two aircraft are assigned to the same stand within a twenty minute window. The apron controller contacts the stand allocation desk and proposes a remote stand for the later arrival. Towing of an aircraft into a remote stand needs a marshaller and a tug with a qualified driver. Keep passengers informed through the gate display and the announcement script."
+    },
+    {
+      "doc_id": "APT-OPS-SYN-003",
+      "title": "Low visibility operations ramp safety (synthetic)",
+      "source_system": "APT-OPS-SYN",
+      "acl": ["controller", "maintenance_engineer", "duty_manager", "incident_commander"],
+      "effective_date": "2026-02-14",
+      "text": "When runway visual range falls below the low visibility threshold, ramp movements are limited to essential tasks. Every vehicle carries a lighting kit and the marshaller wears a high visibility vest with reflective strips. Stop all towing if the lead marshaller cannot see the wing tip of the aircraft. Report every ramp incident to the duty manager at once and log it in the safety reporting system."
+    },
+    {
+      "doc_id": "DR-RUNBOOK-SYN-001",
+      "title": "Restore procedure for the operations knowledge index (synthetic)",
+      "source_system": "DR-RUNBOOK-SYN",
+      "acl": ["sre", "incident_commander", "knowledge_steward"],
+      "effective_date": "2026-06-01",
+      "text": "Use the most recent verified backup. Confirm the backup checksum sidecar before restoring anything. The restore validates every snapshot in memory first. If validation fails, nothing is written and the active snapshot keeps serving. After a successful restore, check the snapshot counts and the index checksum against the manifest. Requeue ingestion jobs that were running at the time of the failure. Record the restore time as the measured recovery time objective and the age of the backup as the recovery point."
+    },
+    {
+      "doc_id": "DR-RUNBOOK-SYN-002",
+      "title": "Chaos test approval and blast radius rules (synthetic)",
+      "source_system": "DR-RUNBOOK-SYN",
+      "acl": ["sre", "knowledge_steward"],
+      "effective_date": "2026-06-01",
+      "text": "Chaos experiments run only in the training environment. Fault injection requires the explicit development flag and is never enabled in production. Each experiment names a hypothesis, a fault, a seed and a release identifier. The seed makes the query order reproducible. Stop the experiment if an unauthorised citation appears, because that is a security defect and not a resilience result. Attach the report to the release record."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "dataset": "SYNTHETIC demo identities. No passwords. Disabled when DEMO_IDENTITY_ENABLED=false.",
+  "identities": [
+    {"sub": "mx-tomas", "name": "Tomas Reyes (maintenance engineer)", "roles": ["maintenance_engineer"], "scope": "base-A/line-maintenance"},
+    {"sub": "duty-helen", "name": "Helen Okoye (duty manager)", "roles": ["duty_manager"], "scope": "base-A/operations"},
+    {"sub": "ops-mira", "name": "Mira Patel (apron controller)", "roles": ["controller"], "scope": "base-A/apron-control"},
+    {"sub": "ic-raj", "name": "Raj Iyer (incident commander)", "roles": ["incident_commander", "duty_manager"], "scope": "base-A/command"},
+    {"sub": "sre-kofi", "name": "Kofi Mensah (SRE)", "roles": ["sre"], "scope": "platform"},
+    {"sub": "steward-lena", "name": "Lena Brandt (knowledge steward)", "roles": ["knowledge_steward"], "scope": "platform"},
+    {"sub": "partner-guest", "name": "Partner observer (no roles)", "roles": [], "scope": "partner-guest"}
+  ]
+}

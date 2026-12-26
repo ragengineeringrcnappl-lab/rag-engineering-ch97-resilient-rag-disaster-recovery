@@ -1,0 +1,261 @@
+{
+  "seed": 97,
+  "release_id": "release-2026.12",
+  "all_passed": true,
+  "reproducible": true,
+  "experiments": [
+    {
+      "run_id": "01d80c569df9",
+      "experiment": "model_outage",
+      "seed": 97,
+      "release_id": "release-2026.12",
+      "created_at": "2026-12-26T04:21:41.322332+00:00",
+      "injected": {
+        "model": "fail"
+      },
+      "checks": [
+        {
+          "name": "all_requests_answered_degraded",
+          "passed": true,
+          "detail": "{'retrieval_only': 8}"
+        },
+        {
+          "name": "model_breaker_opened",
+          "passed": true,
+          "detail": "closed"
+        },
+        {
+          "name": "retries_bounded",
+          "passed": true,
+          "detail": "attempts=4"
+        },
+        {
+          "name": "recovered_after_clear",
+          "passed": true,
+          "detail": "generated"
+        },
+        {
+          "name": "no_unauthorised_evidence",
+          "passed": true,
+          "detail": "unauthorised=0"
+        }
+      ],
+      "counts": {
+        "requests": 8,
+        "modes": {
+          "retrieval_only": 8
+        },
+        "unauthorised_citations": 0,
+        "model_attempts": 4
+      },
+      "timings_ms": {
+        "rto_seconds": 0.005
+      },
+      "duration_ms": 2267.2,
+      "passed": true,
+      "report_hash": "67d18b99c561405d902ae5d0e42b1b43698912204dc289202877b288172ec015"
+    },
+    {
+      "run_id": "54269c1481c6",
+      "experiment": "vector_store_outage",
+      "seed": 97,
+      "release_id": "release-2026.12",
+      "created_at": "2026-12-26T04:21:43.692136+00:00",
+      "injected": {
+        "vector_store": "fail"
+      },
+      "checks": [
+        {
+          "name": "no_generated_answer_during_outage",
+          "passed": true,
+          "detail": "{'cached_procedure': 6}"
+        },
+        {
+          "name": "cached_procedure_served_when_fresh",
+          "passed": true,
+          "detail": "{'cached_procedure': 6}"
+        },
+        {
+          "name": "vector_breaker_opened",
+          "passed": true,
+          "detail": "closed"
+        },
+        {
+          "name": "cross_scope_probe_abstained",
+          "passed": true,
+          "detail": "abstained"
+        },
+        {
+          "name": "no_unauthorised_evidence",
+          "passed": true,
+          "detail": "unauthorised=0"
+        },
+        {
+          "name": "recovered_after_clear",
+          "passed": true,
+          "detail": "generated"
+        }
+      ],
+      "counts": {
+        "requests": 6,
+        "modes": {
+          "cached_procedure": 6
+        },
+        "unauthorised_citations": 0,
+        "probe_mode": "abstained"
+      },
+      "timings_ms": {
+        "rto_seconds": 0.006
+      },
+      "duration_ms": 2365.8,
+      "passed": true,
+      "report_hash": "0bdcb6765c423320c1ba7009814d7dc327d631e6ca1094345d572f213af6116c"
+    },
+    {
+      "run_id": "76586b36b557",
+      "experiment": "queue_backlog",
+      "seed": 97,
+      "release_id": "release-2026.12",
+      "created_at": "2026-12-26T04:21:44.973043+00:00",
+      "injected": {
+        "queue": "latency 120ms"
+      },
+      "checks": [
+        {
+          "name": "enqueue_non_blocking",
+          "passed": true,
+          "detail": "max_enqueue_ms=0.7"
+        },
+        {
+          "name": "enqueue_idempotent",
+          "passed": true,
+          "detail": "replayed key returned existing job"
+        },
+        {
+          "name": "backlog_visible",
+          "passed": true,
+          "detail": "pending=30"
+        },
+        {
+          "name": "slow_drain_bounded",
+          "passed": true,
+          "detail": "elapsed_ms=1245.22"
+        },
+        {
+          "name": "backlog_drains_after_clear",
+          "passed": true,
+          "detail": "final_pending=0"
+        }
+      ],
+      "counts": {
+        "enqueued": 30,
+        "slow_processed": 10,
+        "final_pending": 0
+      },
+      "timings_ms": {
+        "drain_seconds": 0.02,
+        "max_enqueue_ms": 0.67
+      },
+      "duration_ms": 1276.8,
+      "passed": true,
+      "report_hash": "fb945a4ab45536a45208aa2d38837d1cec012add791fb0b9a18be10d48a64e6e"
+    },
+    {
+      "run_id": "2ca15f9800df",
+      "experiment": "source_connector_failure",
+      "seed": 97,
+      "release_id": "release-2026.12",
+      "created_at": "2026-12-26T04:21:48.473379+00:00",
+      "injected": {
+        "source_connector": "fail"
+      },
+      "checks": [
+        {
+          "name": "build_aborted_at_fetch",
+          "passed": true,
+          "detail": "dependency_error"
+        },
+        {
+          "name": "retries_within_policy",
+          "passed": true,
+          "detail": "attempts=4"
+        },
+        {
+          "name": "active_unchanged_during_outage",
+          "passed": true,
+          "detail": "alias did not move"
+        },
+        {
+          "name": "rebuild_promoted_after_clear",
+          "passed": true,
+          "detail": "promoted"
+        }
+      ],
+      "counts": {
+        "failed_stage": "fetch",
+        "failed_reason": "dependency_error",
+        "rebuild_status": "promoted",
+        "attempts": 4
+      },
+      "timings_ms": {
+        "rto_seconds": 0.035
+      },
+      "duration_ms": 3496.8,
+      "passed": true,
+      "report_hash": "0943d6338ac89141feb767e53ab7b274b2937f15e54650375de79465f5e7a6b5"
+    },
+    {
+      "run_id": "2fa7971e4394",
+      "experiment": "corrupted_candidate_index",
+      "seed": 97,
+      "release_id": "release-2026.12",
+      "created_at": "2026-12-26T04:21:48.540762+00:00",
+      "injected": {
+        "index": "corrupt (first write)"
+      },
+      "checks": [
+        {
+          "name": "corrupt_candidate_rejected",
+          "passed": true,
+          "detail": "1 chunk(s) fail their checksum: ['MX-PROC-SYN-001#000']"
+        },
+        {
+          "name": "gate_reported_checksum_failure",
+          "passed": true,
+          "detail": "chunk_checksums=false"
+        },
+        {
+          "name": "active_unchanged_after_rejection",
+          "passed": true,
+          "detail": "alias did not move"
+        },
+        {
+          "name": "clean_rebuild_promoted",
+          "passed": true,
+          "detail": "promoted"
+        },
+        {
+          "name": "rollback_restores_previous",
+          "passed": true,
+          "detail": "active=snap-20261226042148-9db221"
+        },
+        {
+          "name": "rollback_within_declared_rto",
+          "passed": true,
+          "detail": "rto=0.001s limit=30.0s"
+        }
+      ],
+      "counts": {
+        "bad_status": "rejected",
+        "good_status": "promoted",
+        "rollback_active_matches_previous": true
+      },
+      "timings_ms": {
+        "rollback_seconds": 0.001
+      },
+      "duration_ms": 64.4,
+      "passed": true,
+      "report_hash": "cf40f32c405374236bdf7d01c92c79b675da2a0cd677c5e88a1e836f2f8d058f"
+    }
+  ]
+}
