@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "appName": {
+      "value": "airline-ops-rag"
+    },
+    "location": {
+      "value": "<set-me>"
+    },
+    "backendImage": {
+      "value": "<set-me>"
+    },
+    "frontendImage": {
+      "value": "<set-me>"
+    },
+    "pgAdminLogin": {
+      "value": "opsadmin"
+    },
+    "pgAdminPassword": {
+      "value": "<set-me-secret>"
+    },
+    "identitySecret": {
+      "value": "<set-me-secret>"
+    },
+    "serviceSecret": {
+      "value": "<set-me-secret>"
+    },
+    "ffAzureEmbeddingsEnabled": {
+      "value": false
+    },
+    "ffAzureChatEnabled": {
+      "value": false
+    },
+    "ffCachedProcedureFallbackEnabled": {
+      "value": false
+    },
+    "ffRetrievalOnlyFallbackEnabled": {
+      "value": false
+    }
+  }
+}
